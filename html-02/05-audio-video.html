@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 5 · Audio and Video | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 5 &middot; Audio and Video</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slides 19&ndash;21</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="audio" data-note="&lt;code&gt;controls&lt;/code&gt; shows the play button, timeline and volume. Without &lt;code&gt;controls&lt;/code&gt; the player is invisible.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Audio</title>
+</head>
+<body>
+  <h2>Audio</h2>
+  <audio src="media/chime.mp3" controls></audio>
+  <p>Press play to hear a short chime.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="video + poster" data-note="&lt;code&gt;poster&lt;/code&gt; is the picture shown before the video starts. &lt;code&gt;width&lt;/code&gt; sets the player size.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video</title>
+</head>
+<body>
+  <h2>Video</h2>
+  <video src="media/intro.mp4" controls width="480" poster="images/video-poster.jpg"></video>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="autoplay, muted, loop" data-note="Browsers only allow &lt;b&gt;autoplay&lt;/b&gt; when the video is &lt;b&gt;muted&lt;/b&gt;. &lt;code&gt;loop&lt;/code&gt; starts it again at the end. Remove &lt;code&gt;muted&lt;/code&gt; and click &lt;b&gt;Reload&lt;/b&gt;: the video usually stays paused.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Autoplay</title>
+</head>
+<body>
+  <video src="media/intro.mp4" width="480" autoplay muted loop></video>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Several sources" data-note="The browser plays the &lt;b&gt;first&lt;/b&gt; &lt;code&gt;&amp;lt;source&amp;gt;&lt;/code&gt; it supports. &lt;code&gt;type&lt;/code&gt; lets it skip formats it cannot play without downloading them.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sources</title>
+</head>
+<body>
+  <video controls width="480" poster="images/video-poster.jpg">
+    <source src="media/intro.webm" type="video/webm">
+    <source src="media/intro.mp4" type="video/mp4">
+    Your browser does not support the video element.
+  </video>
+
+  <audio controls>
+    <source src="media/chime.ogg" type="audio/ogg">
+    <source src="media/chime.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Missing file" data-note="The text between the tags appears only in old browsers &lt;b&gt;without&lt;/b&gt; video support. For a missing or unplayable file, modern browsers show an empty player instead &amp;ndash; so always check your file paths.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Missing Video</title>
+</head>
+<body>
+  <video src="media/missing.mp4" controls width="320">
+    This text is NOT shown for a missing file.
+  </video>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

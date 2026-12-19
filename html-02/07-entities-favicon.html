@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 7 · Entities and Favicon | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 7 &middot; Entities and Favicon</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slides 23&ndash;24</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Reserved characters" data-note="&lt;code&gt;&amp;lt;&lt;/code&gt; and &lt;code&gt;&amp;gt;&lt;/code&gt; start and end tags, so to &lt;b&gt;show&lt;/b&gt; them write &lt;code&gt;&amp;amp;lt;&lt;/code&gt; and &lt;code&gt;&amp;amp;gt;&lt;/code&gt;. Look at what the last line does.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reserved Characters</title>
+</head>
+<body>
+  <p>The paragraph tag is &lt;p&gt;.</p>
+  <p>5 &lt; 10 &amp;&amp; 10 &gt; 5</p>
+  <p>She said &quot;Hello&quot;.</p>
+  <p>Wrong: The paragraph tag is <p>.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Symbols" data-note="Entities give you symbols that are not on the keyboard. Use a number when there is no name, like the Taka sign (&amp;#2547;).">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Symbols</title>
+</head>
+<body>
+  <p>&copy; 2026 Dhaka International University</p>
+  <p>Brand&reg; and Product&trade;</p>
+  <p>Temperature: 30&deg;C</p>
+  <p>Price: &#2547;500</p>
+  <p>Arrows: &larr; &uarr; &rarr; &darr;</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="&amp;nbsp; (no-break space)" data-note="&lt;code&gt;&amp;amp;nbsp;&lt;/code&gt; is a space that never breaks a line and never collapses. Make the box narrower or wider and watch &lt;b&gt;100&amp;nbsp;km&lt;/b&gt; stay together.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>No-break Space</title>
+</head>
+<body>
+  <p style="width: 150px; border: 1px solid #999;">Normal: the city is 100 km from here.</p>
+  <p style="width: 150px; border: 1px solid #999;">With nbsp: the city is 100&nbsp;km from here.</p>
+  <p>Extra spaces: A&nbsp;&nbsp;&nbsp;&nbsp;B</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Show code on a page" data-note="To display HTML code as text, write every &lt;code&gt;&amp;lt;&lt;/code&gt; as &lt;code&gt;&amp;amp;lt;&lt;/code&gt;. &lt;code&gt;&amp;lt;pre&amp;gt;&lt;/code&gt; keeps the spacing and &lt;code&gt;&amp;lt;code&amp;gt;&lt;/code&gt; marks it as code.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Showing Code</title>
+</head>
+<body>
+  <p>Your first page:</p>
+  <pre><code>&lt;!DOCTYPE html&gt;
+  &lt;html&gt;
+    &lt;body&gt;
+      &lt;h1&gt;Hello&lt;/h1&gt;
+    &lt;/body&gt;
+  &lt;/html&gt;</code></pre>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Favicon" data-note="The favicon is linked in the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt;. Click &lt;b&gt;Open in new tab&lt;/b&gt; and look at the browser tab: the orange &lt;b&gt;M&lt;/b&gt; icon appears.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Favicon Demo</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+</head>
+<body>
+  <h1>Look at the browser tab</h1>
+  <p>The small icon next to the title is the favicon.</p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 8 · Build a Mini Website Step by Step | HTML Lecture 02</title>
+  <link rel="icon" href="../images/favicon.png">
+  <link rel="stylesheet" href="../assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="../index.html">&larr; All demos</a>
+    <h1>Demo 8 &middot; Build a Mini Website Step by Step</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slide 25</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Step 1" data-note="&lt;b&gt;Step 1:&lt;/b&gt; skeleton, favicon, the site title in &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; and a menu: a &lt;code&gt;&amp;lt;ul&amp;gt;&lt;/code&gt; of links inside &lt;code&gt;&amp;lt;nav&amp;gt;&lt;/code&gt;. The menu links already work &amp;ndash; try Gallery, then &lt;b&gt;Reload&lt;/b&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <h1 id="top">Campus Tour</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/media.html">Video and Audio</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <hr>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 2" data-note="&lt;b&gt;Step 2:&lt;/b&gt; a Welcome section with an &lt;code&gt;id&lt;/code&gt; and the campus picture (&lt;code&gt;src&lt;/code&gt;, &lt;code&gt;alt&lt;/code&gt;, &lt;code&gt;width&lt;/code&gt;, &lt;code&gt;height&lt;/code&gt;).">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <h1 id="top">Campus Tour</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/media.html">Video and Audio</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <hr>
+
+  <h2 id="welcome">Welcome</h2>
+  <p>Take a short tour of our <strong>CSE department</strong>.</p>
+  <img src="images/campus.jpg" alt="Drawing of a university building with trees" width="480" height="270">
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 3" data-note="&lt;b&gt;Step 3:&lt;/b&gt; an ordered list and a link to the gallery page in the &lt;code&gt;pages&lt;/code&gt; folder.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <h1 id="top">Campus Tour</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/media.html">Video and Audio</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <hr>
+
+  <h2 id="welcome">Welcome</h2>
+  <p>Take a short tour of our <strong>CSE department</strong>.</p>
+  <img src="images/campus.jpg" alt="Drawing of a university building with trees" width="480" height="270">
+
+  <h2>Places to Visit</h2>
+  <ol>
+    <li>Computer lab</li>
+    <li>Library</li>
+    <li>Garden</li>
+  </ol>
+  <p><a href="pages/gallery.html">See all pictures in the gallery</a></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 4" data-note="&lt;b&gt;Step 4:&lt;/b&gt; a video with a poster and two sources.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <h1 id="top">Campus Tour</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/media.html">Video and Audio</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <hr>
+
+  <h2 id="welcome">Welcome</h2>
+  <p>Take a short tour of our <strong>CSE department</strong>.</p>
+  <img src="images/campus.jpg" alt="Drawing of a university building with trees" width="480" height="270">
+
+  <h2>Places to Visit</h2>
+  <ol>
+    <li>Computer lab</li>
+    <li>Library</li>
+    <li>Garden</li>
+  </ol>
+  <p><a href="pages/gallery.html">See all pictures in the gallery</a></p>
+
+  <h2>Watch the Intro</h2>
+  <video controls width="480" poster="images/video-poster.jpg">
+    <source src="media/intro.webm" type="video/webm">
+    <source src="media/intro.mp4" type="video/mp4">
+    Your browser does not support the video element.
+  </video>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 5" data-note="&lt;b&gt;Step 5:&lt;/b&gt; a footer with &lt;code&gt;&amp;amp;copy;&lt;/code&gt;, an email link and a bookmark back to the top. This is exactly the finished home page.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <h1 id="top">Campus Tour</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/media.html">Video and Audio</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <hr>
+
+  <h2 id="welcome">Welcome</h2>
+  <p>Take a short tour of our <strong>CSE department</strong>.</p>
+  <img src="images/campus.jpg" alt="Drawing of a university building with trees" width="480" height="270">
+
+  <h2>Places to Visit</h2>
+  <ol>
+    <li>Computer lab</li>
+    <li>Library</li>
+    <li>Garden</li>
+  </ol>
+  <p><a href="pages/gallery.html">See all pictures in the gallery</a></p>
+
+  <h2>Watch the Intro</h2>
+  <video controls width="480" poster="images/video-poster.jpg">
+    <source src="media/intro.webm" type="video/webm">
+    <source src="media/intro.mp4" type="video/mp4">
+    Your browser does not support the video element.
+  </video>
+
+  <hr>
+  <p><small>&copy; 2026 CSE Department &middot;
+    <a href="mailto:cse.office@example.com">cse.office@example.com</a> &middot;
+    <a href="#top">Back to top</a></small></p>
+</body>
+</html>
+  </script>
+  <script src="../assets/demo.js"></script>
+</body>
+</html>

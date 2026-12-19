@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 1 · Hyperlinks | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 1 &middot; Hyperlinks</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slides 4&ndash;9</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Your first link" data-note="&lt;b&gt;href&lt;/b&gt; says where the link goes; the text between &lt;code&gt;&amp;lt;a&amp;gt;&lt;/code&gt; and &lt;code&gt;&amp;lt;/a&amp;gt;&lt;/code&gt; is what people click. Hover the first link to see its &lt;code&gt;title&lt;/code&gt;. After following a link inside the output, click &lt;b&gt;Reload&lt;/b&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Useful Links</title>
+</head>
+<body>
+  <h1>Useful Links</h1>
+  <p>Learn more at <a href="https://developer.mozilla.org/" target="_blank" title="Mozilla Developer Network">MDN Web Docs</a>.</p>
+  <p>Visit our <a href="mini-site/index.html">Campus Tour mini site</a>.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Absolute vs relative" data-note="Absolute URLs include &lt;code&gt;https://&lt;/code&gt; and the domain. Relative URLs are paths to files on &lt;b&gt;this&lt;/b&gt; site. Try the last link: without &lt;code&gt;https://&lt;/code&gt; the browser looks for a &lt;b&gt;file&lt;/b&gt; called www.w3.org and finds nothing.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Absolute and Relative</title>
+</head>
+<body>
+  <h2>Absolute URLs (full address)</h2>
+  <p><a href="https://www.w3.org/" target="_blank">W3C website</a></p>
+  <p><a href="https://en.wikipedia.org/wiki/HTML" target="_blank">HTML on Wikipedia</a></p>
+
+  <h2>Relative URLs (files on this site)</h2>
+  <p><a href="mini-site/index.html">Mini site home page</a></p>
+  <p><a href="mini-site/pages/gallery.html">Gallery page (inside the pages folder)</a></p>
+  <p><a href="images/campus.jpg">Open the campus picture</a></p>
+
+  <h2>A common mistake</h2>
+  <p><a href="www.w3.org">www.w3.org (no https://)</a></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="target and title" data-note="&lt;code&gt;_self&lt;/code&gt; (the default) opens the page in the same place; &lt;code&gt;_blank&lt;/code&gt; opens a new tab. &lt;code&gt;rel=&quot;noopener&quot;&lt;/code&gt; stops the new tab from controlling your page.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>target and title</title>
+</head>
+<body>
+  <p><a href="mini-site/index.html" target="_self">_self: opens here (default)</a></p>
+  <p><a href="mini-site/index.html" target="_blank">_blank: opens in a new tab</a></p>
+  <p><a href="https://www.w3.org/" target="_blank" rel="noopener" title="World Wide Web Consortium">W3C (hover me first)</a></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Email, phone and download" data-note="&lt;code&gt;mailto:&lt;/code&gt; opens the email app, &lt;code&gt;tel:&lt;/code&gt; starts a call on phones, and &lt;code&gt;download&lt;/code&gt; saves the file instead of opening it. The address and number here are examples only.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Special Links</title>
+</head>
+<body>
+  <p>Email: <a href="mailto:cse.office@example.com?subject=MSL%20Lab">cse.office@example.com</a></p>
+  <p>Phone: <a href="tel:+8801700000000">+880 1700-000000</a></p>
+  <p><a href="images/campus.jpg" download="campus-drawing.jpg">Download the campus picture</a></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Bookmarks on one page" data-note="Give the target an &lt;code&gt;id&lt;/code&gt;, then link to it with &lt;code&gt;#&lt;/code&gt; + the id. Click &lt;b&gt;CSS&lt;/b&gt; or &lt;b&gt;JavaScript&lt;/b&gt;, then &lt;b&gt;Back to top&lt;/b&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Notes</title>
+</head>
+<body>
+  <h1 id="top">MSL Course Notes</h1>
+  <p>Jump to: <a href="#html">HTML</a> | <a href="#css">CSS</a> | <a href="#js">JavaScript</a></p>
+
+  <h2 id="html">HTML</h2>
+  <p>HTML gives a web page its structure: headings, paragraphs, lists, links and images.</p>
+  <p>Every page starts with the same skeleton: DOCTYPE, html, head and body.</p>
+  <p>Links are what turn single pages into a web of connected documents.</p>
+  <p>HTML gives a web page its structure: headings, paragraphs, lists, links and images.</p>
+  <p>Every page starts with the same skeleton: DOCTYPE, html, head and body.</p>
+  <p>Links are what turn single pages into a web of connected documents.</p>
+  <p><a href="#top">Back to top</a></p>
+
+  <h2 id="css">CSS</h2>
+  <p>CSS controls how the page looks: colours, fonts, spacing and layout.</p>
+  <p>One CSS file can style hundreds of pages at once.</p>
+  <p>We will start CSS after the four HTML lectures.</p>
+  <p>CSS controls how the page looks: colours, fonts, spacing and layout.</p>
+  <p>One CSS file can style hundreds of pages at once.</p>
+  <p>We will start CSS after the four HTML lectures.</p>
+  <p><a href="#top">Back to top</a></p>
+
+  <h2 id="js">JavaScript</h2>
+  <p>JavaScript makes pages interactive: it reacts to clicks, typing and other events.</p>
+  <p>It can change any part of the page while the user is looking at it.</p>
+  <p>JavaScript runs inside the browser, on the user's computer.</p>
+  <p>JavaScript makes pages interactive: it reacts to clicks, typing and other events.</p>
+  <p>It can change any part of the page while the user is looking at it.</p>
+  <p>JavaScript runs inside the browser, on the user's computer.</p>
+  <p><a href="#top">Back to top</a></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Section of another page" data-note="Put the page path first and the id after &lt;code&gt;#&lt;/code&gt;: &lt;code&gt;page.html#id&lt;/code&gt;. Click &lt;b&gt;Reload&lt;/b&gt; to come back.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jump to Another Page</title>
+</head>
+<body>
+  <p><a href="mini-site/pages/contact.html#map">Contact page &rarr; Map section</a></p>
+  <p><a href="mini-site/index.html#welcome">Home page &rarr; Welcome section</a></p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

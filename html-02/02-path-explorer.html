@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 2 &middot; Path Explorer | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+  <style>
+    .px { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 18px; padding: 16px 22px 24px; }
+    .box { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; background: #fff; }
+    .box h2 { font-size: 18px; margin: 0 0 12px; color: var(--orange); }
+    .tree2 { font: 17px/1.9 Consolas, "Courier New", monospace; margin: 0; padding: 0; list-style: none; }
+    .tree2 li { padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+    .tree2 li.cur { background: var(--teal); color: #fff; }
+    .tree2 li.hit { background: var(--amber); color: #fff; font-weight: bold; }
+    .tree2 .ico { display: inline-block; width: 1.6em; }
+    label { display: block; font-weight: bold; margin: 12px 0 6px; }
+    select, input[type=text] { width: 100%; font: 18px Consolas, "Courier New", monospace; padding: 9px 10px;
+      border: 1.5px solid var(--line); border-radius: 8px; }
+    select:focus, input:focus { outline: 2px solid var(--teal); border-color: var(--teal); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chips button { font: bold 15px Consolas, "Courier New", monospace; padding: 7px 11px; border-radius: 16px;
+      border: 1.5px solid var(--teal); background: #fff; color: var(--teal); cursor: pointer; }
+    .chips button:hover { background: var(--teal); color: #fff; }
+    .result { margin-top: 16px; padding: 14px 16px; border-radius: 10px; font-size: 17px; line-height: 1.5; }
+    .result.ok { background: #EAF4E4; border: 1.5px solid var(--green); }
+    .result.bad { background: #FBE9E7; border: 1.5px solid #B03A2E; }
+    .result.out { background: #EEF0F8; border: 1.5px solid var(--purple); }
+    .result code { font-weight: bold; color: var(--teal); }
+    .steps { margin: 10px 0 0; padding-left: 22px; }
+    .steps li { margin: 4px 0; }
+    @media (max-width: 900px) { .px { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 2 &middot; Path Explorer</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slide 6</span>
+  </header>
+  <div class="note" style="margin-top:12px;border-radius:8px">Choose the page where the link is written, then type or pick a path.
+    The explorer follows the path step by step and shows which file it reaches in the <b>mini-site</b> folder.</div>
+  <main class="px">
+    <section class="box">
+      <h2>Files in mini-site/</h2>
+      <ul class="tree2" id="tree"></ul>
+    </section>
+    <section class="box">
+      <h2>Follow a path</h2>
+      <label for="cur">1. The page where the link is written</label>
+      <select id="cur"></select>
+      <label for="path">2. The path in href or src</label>
+      <input type="text" id="path" value="../images/lab.jpg" autocomplete="off" spellcheck="false">
+      <div class="chips" id="chips"></div>
+      <div class="result" id="result"></div>
+    </section>
+  </main>
+  <script>
+    {
+      const FILES = ["index.html", "builder.html", "pages/", "pages/gallery.html", "pages/media.html", "pages/contact.html", "images/", "images/campus.jpg", "images/lab.jpg", "images/library.jpg", "images/garden.jpg", "images/favicon.png", "images/video-poster.jpg", "media/", "media/intro.mp4", "media/intro.webm", "media/chime.mp3", "media/chime.ogg"];
+      const PRESETS = {"index.html": ["pages/gallery.html", "images/campus.jpg", "./pages/contact.html", "gallery.html", "#welcome", "https://www.w3.org/"], "pages/gallery.html": ["contact.html", "./media.html", "../index.html", "../images/lab.jpg", "images/lab.jpg", "/images/lab.jpg"], "pages/media.html": ["../media/intro.mp4", "media/intro.mp4", "../../index.html", "gallery.html", "../index.html#welcome", "../images/video-poster.jpg"], "pages/contact.html": ["../index.html", "contact.html#map", "../pages/gallery.html", "../Images/lab.jpg", "../images/", "mailto:cse.office@example.com"]};
+      const ROOT = "https://monir1703175ac.github.io/msl-demos/html-02/mini-site/";
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+      const pages = Object.keys(PRESETS);
+      $("cur").innerHTML = pages.map((p) => '<option value="' + p + '">mini-site/' + p + "</option>").join("");
+      $("cur").value = "pages/gallery.html";
+
+      function drawTree(cur, hit) {
+        const rows = ['<li data-p=""><span class="ico">&#128193;</span>mini-site/</li>'].concat(FILES.map((f) => {
+          const depth = f.replace(/\/$/, "").split("/").length;
+          const name = f.replace(/\/$/, "").split("/").pop() + (f.endsWith("/") ? "/" : "");
+          const ico = f.endsWith("/") ? "&#128193;" : "&#128196;";
+          const cls = f === cur ? "cur" : f === hit ? "hit" : "";
+          return '<li class="' + cls + '" style="padding-left:' + (8 + depth * 26) + 'px"><span class="ico">' + ico + "</span>" + esc(name) + "</li>";
+        }));
+        $("tree").innerHTML = rows.join("");
+      }
+
+      function folderOf(p) { const i = p.lastIndexOf("/"); return i < 0 ? "" : p.slice(0, i + 1); }
+
+      function explain(cur, raw) {
+        const steps = [];
+        let path = raw.split("#")[0].split("?")[0];
+        let folder = folderOf(cur).split("/").filter(Boolean);
+        if (path.startsWith("/")) {
+          steps.push("<code>/</code> at the start: begin at the <b>website root</b> (monir1703175ac.github.io/), not at mini-site/.");
+          return steps;
+        }
+        steps.push("Start in the folder of your page: <code>mini-site/" + folder.map((f) => f + "/").join("") + "</code>");
+        const parts = path.split("/");
+        parts.forEach((part, i) => {
+          const last = i === parts.length - 1;
+          if (part === "" ) return;
+          if (part === ".") steps.push("<code>./</code>: stay in this folder");
+          else if (part === "..") {
+            if (folder.length === 0) steps.push("<code>../</code>: go up and leave mini-site/");
+            else { folder.pop(); steps.push("<code>../</code>: go up one folder to <code>mini-site/" + folder.map((f) => f + "/").join("") + "</code>"); }
+          } else if (!last) { folder.push(part); steps.push("<code>" + esc(part) + "/</code>: go into the folder " + esc(part)); }
+          else steps.push("<code>" + esc(part) + "</code>: open this file");
+        });
+        if (raw.includes("#")) steps.push("<code>#" + esc(raw.split("#")[1]) + "</code>: then jump to the element with that id");
+        return steps;
+      }
+
+      function update() {
+        const cur = $("cur").value;
+        const raw = $("path").value.trim();
+        $("chips").innerHTML = PRESETS[cur].map((p) => '<button type="button">' + esc(p) + "</button>").join("");
+        const box = $("result");
+        let hit = null;
+        if (!raw) { box.className = "result"; box.innerHTML = ""; drawTree(cur, null); return; }
+        if (/^(mailto|tel):/i.test(raw)) {
+          box.className = "result out";
+          box.innerHTML = "<b>Not a file path.</b> <code>" + esc(raw.split(":")[0]) + ":</code> links open an app (email or phone), not a file.";
+          drawTree(cur, null); return;
+        }
+        let url;
+        try { url = new URL(raw, ROOT + cur); } catch (e) { box.className = "result bad"; box.innerHTML = "This is not a valid path."; return; }
+        const rootUrl = new URL(ROOT);
+        const steps = explain(cur, raw).map((s) => "<li>" + s + "</li>").join("");
+        if (url.origin !== rootUrl.origin) {
+          box.className = "result out";
+          box.innerHTML = "<b>Absolute URL:</b> another website (<code>" + esc(url.host) + "</code>). The browser goes there directly; your folders do not matter.";
+        } else if (!url.pathname.startsWith(rootUrl.pathname)) {
+          box.className = "result bad";
+          box.innerHTML = "<b>&#10007; Outside the mini site:</b> <code>" + esc(url.pathname) + "</code><ol class='steps'>" + steps + "</ol>";
+        } else {
+          const rel = decodeURIComponent(url.pathname.slice(rootUrl.pathname.length));
+          const exists = rel === "" || FILES.includes(rel);
+          hit = rel;
+          box.className = "result " + (exists ? "ok" : "bad");
+          box.innerHTML = (exists ? "<b>&#10003; Found:</b> " : "<b>&#10007; Broken link, no such file:</b> ") +
+            "<code>mini-site/" + esc(rel) + "</code>" + (url.hash ? " <code>" + esc(url.hash) + "</code>" : "") +
+            "<ol class='steps'>" + steps + "</ol>" +
+            (!exists && rel.toLowerCase() !== rel && FILES.includes(rel.toLowerCase()) ? "<p>Web servers treat capital letters as different: use <code>" + esc(rel.toLowerCase()) + "</code>.</p>" : "");
+        }
+        drawTree(cur, hit);
+      }
+
+      $("cur").addEventListener("change", () => { $("path").value = PRESETS[$("cur").value][0]; update(); });
+      $("path").addEventListener("input", update);
+      $("chips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { $("path").value = b.textContent; update(); } });
+      update();
+    }
+  </script>
+</body>
+</html>

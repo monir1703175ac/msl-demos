@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 3 · Images | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 3 &middot; Images</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slides 10&ndash;13</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="src, alt, width, height" data-note="&lt;code&gt;src&lt;/code&gt; = which file, &lt;code&gt;alt&lt;/code&gt; = what it shows in words, &lt;code&gt;width&lt;/code&gt;/&lt;code&gt;height&lt;/code&gt; = size in pixels. Change the width to 240 and the height to 135.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Campus</title>
+</head>
+<body>
+  <h2>Our Campus</h2>
+  <img src="images/campus.jpg" alt="Drawing of a university building with trees" width="480" height="270">
+  <p>The picture is stored in the <code>images</code> folder.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Broken image and alt" data-note="Both images point to a file that does not exist (&lt;code&gt;campuss.jpg&lt;/code&gt;). With &lt;code&gt;alt&lt;/code&gt;, people still know what should be there; without it they see only an icon. Fix the file name to &lt;code&gt;campus.jpg&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Broken Image</title>
+</head>
+<body>
+  <p>With alt text:</p>
+  <img src="images/campuss.jpg" alt="Drawing of a university building with trees" width="320" height="180">
+  <p>Without alt text:</p>
+  <img src="images/campuss.jpg" width="320" height="180">
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="One photo, three formats" data-note="The same photo saved three ways: for photos, &lt;b&gt;PNG&lt;/b&gt; is about ten times bigger than &lt;b&gt;JPG&lt;/b&gt; or &lt;b&gt;WebP&lt;/b&gt;. Scroll down: for a flat drawing with few colours, PNG is &lt;b&gt;smaller&lt;/b&gt; than JPG.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Formats</title>
+</head>
+<body>
+  <h3>JPG (105 KB)</h3>
+  <img src="images/sunset.jpg" alt="Sunset over hills and a lake (JPG)" width="320" height="180">
+  <h3>PNG (1,094 KB)</h3>
+  <img src="images/sunset.png" alt="Sunset over hills and a lake (PNG)" width="320" height="180">
+  <h3>WebP (97 KB)</h3>
+  <img src="images/sunset.webp" alt="Sunset over hills and a lake (WebP)" width="320" height="180">
+
+  <h2>A flat drawing is different</h2>
+  <h3>PNG (21 KB)</h3>
+  <img src="images/campus.png" alt="Drawing of a university building (PNG)" width="320" height="180">
+  <h3>JPG (34 KB)</h3>
+  <img src="images/campus.jpg" alt="Drawing of a university building (JPG)" width="320" height="180">
+  <h3>WebP (10 KB)</h3>
+  <img src="images/campus.webp" alt="Drawing of a university building (WebP)" width="320" height="180">
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="PNG transparency" data-note="PNG can have &lt;b&gt;transparent&lt;/b&gt; parts, so the coloured background shows through. JPG cannot: the corners become white.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transparency</title>
+</head>
+<body>
+  <div style="background: #1F6F78; padding: 16px;">
+    <img src="images/badge.png" alt="Course badge saved as PNG" width="150" height="150">
+    <img src="images/badge.jpg" alt="Course badge saved as JPG" width="150" height="150">
+  </div>
+  <p>Left: PNG (see-through corners). Right: JPG (white corners).</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="SVG stays sharp" data-note="SVG is drawn from shapes, so it stays sharp at any size. The small PNG icon becomes blurry when it is stretched.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVG vs PNG</title>
+</head>
+<body>
+  <p>SVG at 60px and 240px:</p>
+  <img src="images/code-icon.svg" alt="Code icon (SVG)" width="60" height="60">
+  <img src="images/code-icon.svg" alt="Code icon (SVG)" width="240" height="240">
+  <p>A 64px PNG stretched to 240px:</p>
+  <img src="images/favicon.png" alt="Small PNG icon stretched" width="240" height="240">
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="figure and figcaption" data-note="&lt;code&gt;&amp;lt;figure&amp;gt;&lt;/code&gt; groups a picture with its caption; &lt;code&gt;&amp;lt;figcaption&amp;gt;&lt;/code&gt; is the caption.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Figure</title>
+</head>
+<body>
+  <figure>
+    <img src="images/library.jpg" alt="Shelves full of colourful books" width="400" height="250">
+    <figcaption>Fig. 1: The university library.</figcaption>
+  </figure>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Image as a link" data-note="Put an &lt;code&gt;&amp;lt;img&amp;gt;&lt;/code&gt; inside an &lt;code&gt;&amp;lt;a&amp;gt;&lt;/code&gt; and the picture becomes clickable.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Link</title>
+</head>
+<body>
+  <p>Click the picture to open it full size:</p>
+  <a href="images/garden.jpg" target="_blank">
+    <img src="images/garden.jpg" alt="Garden with flowers and a bench" width="320" height="200">
+  </a>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

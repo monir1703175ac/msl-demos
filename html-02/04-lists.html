@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 4 · Lists | HTML Lecture 02</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 4 &middot; Lists</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 02 &middot; Slides 14&ndash;18</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="reload" title="Show the output of the code again">Reload</button>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Unordered list" data-note="Use &lt;code&gt;&amp;lt;ul&amp;gt;&lt;/code&gt; when the order does not matter. Each item is an &lt;code&gt;&amp;lt;li&amp;gt;&lt;/code&gt; (list item).">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unordered List</title>
+</head>
+<body>
+  <h3>Things to bring to the lab</h3>
+  <ul>
+    <li>Laptop</li>
+    <li>Charger</li>
+    <li>Notebook</li>
+  </ul>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Ordered list options" data-note="&lt;code&gt;type&lt;/code&gt; changes the numbering (1, A, a, I, i), &lt;code&gt;start&lt;/code&gt; sets the first number and &lt;code&gt;reversed&lt;/code&gt; counts down.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ordered Lists</title>
+</head>
+<body>
+  <h3>Default</h3>
+  <ol>
+    <li>Plan</li>
+    <li>Code</li>
+    <li>Test</li>
+  </ol>
+  <h3>type="A"</h3>
+  <ol type="A">
+    <li>Plan</li>
+    <li>Code</li>
+  </ol>
+  <h3>type="i" start="4"</h3>
+  <ol type="i" start="4">
+    <li>Fourth step</li>
+    <li>Fifth step</li>
+  </ol>
+  <h3>reversed</h3>
+  <ol reversed>
+    <li>Three</li>
+    <li>Two</li>
+    <li>One</li>
+  </ol>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Description list" data-note="&lt;code&gt;&amp;lt;dl&amp;gt;&lt;/code&gt; holds terms (&lt;code&gt;&amp;lt;dt&amp;gt;&lt;/code&gt;) and their descriptions (&lt;code&gt;&amp;lt;dd&amp;gt;&lt;/code&gt;): good for glossaries and FAQs.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Glossary</title>
+</head>
+<body>
+  <h3>Web Glossary</h3>
+  <dl>
+    <dt>HTML</dt>
+    <dd>The language for the structure of web pages.</dd>
+    <dt>URL</dt>
+    <dd>The address of a page or file on the web.</dd>
+    <dt>Browser</dt>
+    <dd>The program that shows web pages.</dd>
+  </dl>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Nested lists" data-note="A list inside a list goes &lt;b&gt;inside an &lt;code&gt;&amp;lt;li&amp;gt;&lt;/code&gt;&lt;/b&gt;, before that item&#x27;s closing tag. Open &lt;b&gt;Show DOM tree&lt;/b&gt; to see it.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nested List</title>
+</head>
+<body>
+  <h3>Weekly Plan</h3>
+  <ul>
+    <li>Theory
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ol>
+    </li>
+    <li>Lab
+      <ul>
+        <li>Django setup</li>
+        <li>Templates</li>
+      </ul>
+    </li>
+  </ul>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Navigation menu" data-note="A website menu is a &lt;code&gt;&amp;lt;ul&amp;gt;&lt;/code&gt; of links inside &lt;code&gt;&amp;lt;nav&amp;gt;&lt;/code&gt;. Without CSS it looks like a plain list.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu</title>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="mini-site/index.html">Home</a></li>
+      <li><a href="mini-site/pages/gallery.html">Gallery</a></li>
+      <li><a href="mini-site/pages/media.html">Video and Audio</a></li>
+      <li><a href="mini-site/pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Menu + CSS (preview)" data-note="The same list with a few CSS rules becomes a menu bar. You will write rules like these in the CSS lectures.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu with CSS</title>
+  <style>
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; background: #BC572C; }
+    nav a { display: block; padding: 12px 18px; color: white; text-decoration: none; font-family: Arial, sans-serif; }
+    nav a:hover { background: #E38312; }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="mini-site/index.html">Home</a></li>
+      <li><a href="mini-site/pages/gallery.html">Gallery</a></li>
+      <li><a href="mini-site/pages/media.html">Video and Audio</a></li>
+      <li><a href="mini-site/pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

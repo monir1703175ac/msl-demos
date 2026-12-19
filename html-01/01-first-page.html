@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 1 &middot; Your First Web Page | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 1 &middot; Your First Web Page</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 12</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="My first page" data-note="&lt;b&gt;Try this:&lt;/b&gt; change the text inside &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt;, then change the &lt;code&gt;&amp;lt;title&amp;gt;&lt;/code&gt; and look at the tab name above the output. Click &lt;b&gt;Open in new tab&lt;/b&gt; to see it as a real page.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Web Page</title>
+</head>
+<body>
+  <h1>Hello, World!</h1>
+  <p>This is my first web page.</p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

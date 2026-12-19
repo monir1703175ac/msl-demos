@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 6 &middot; Exam Practice: Find the Errors | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 6 &middot; Exam Practice: Find the Errors</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 28</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Buggy code" data-note="This page has &lt;b&gt;five&lt;/b&gt; mistakes. Find the line, name the problem and fix it in the editor. Use &lt;b&gt;Show DOM tree&lt;/b&gt; to see how the browser guessed.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Error Hunt</title>
+<body>
+  <h1>Welcome to DIU</h2>
+  <p>I <b>love <i>HTML</b></i>.</p>
+  <p>Water is H<sup>2</sup>O.</p>
+  <p>Line one</br>Line two</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Fixed code" data-note="Corrected version: &lt;code&gt;&amp;lt;/head&amp;gt;&lt;/code&gt; added, &lt;code&gt;&amp;lt;/h1&amp;gt;&lt;/code&gt; matches, tags closed in reverse order, &lt;code&gt;&amp;lt;sub&amp;gt;&lt;/code&gt; for H&lt;sub&gt;2&lt;/sub&gt;O, &lt;code&gt;&amp;lt;br&amp;gt;&lt;/code&gt; instead of &lt;code&gt;&amp;lt;/br&amp;gt;&lt;/code&gt;. (Also added &lt;code&gt;&amp;lt;meta charset&amp;gt;&lt;/code&gt;.)">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Error Hunt</title>
+</head>
+<body>
+  <h1>Welcome to DIU</h1>
+  <p>I <b>love <i>HTML</i></b>.</p>
+  <p>Water is H<sub>2</sub>O.</p>
+  <p>Line one<br>Line two</p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

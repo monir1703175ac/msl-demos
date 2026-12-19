@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 3 &middot; Headings, Paragraphs and Whitespace | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 3 &middot; Headings, Paragraphs and Whitespace</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 18&ndash;21</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Headings h1-h6" data-note="Six levels of headings: &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; is the most important. Use them to show the &lt;b&gt;structure&lt;/b&gt; of a page, not to make text big. Use only one &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; per page.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Headings</title>
+</head>
+<body>
+  <h1>Heading 1: Dhaka International University</h1>
+  <h2>Heading 2: Faculty of Science and Engineering</h2>
+  <h3>Heading 3: Department of CSE</h3>
+  <h4>Heading 4: B.Sc. in CSE</h4>
+  <h5>Heading 5: 6th Semester</h5>
+  <h6>Heading 6: Course 0613-305</h6>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Paragraphs, br and hr" data-note="&lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt; makes a block with space above and below. &lt;code&gt;&amp;lt;br&amp;gt;&lt;/code&gt; breaks the line &lt;b&gt;inside&lt;/b&gt; a paragraph. &lt;code&gt;&amp;lt;hr&amp;gt;&lt;/code&gt; draws a thematic break (a horizontal line).">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paragraphs</title>
+</head>
+<body>
+  <h2>Contact</h2>
+  <p>Dhaka International University<br>
+     Satarkul, Badda<br>
+     Dhaka-1212</p>
+  <hr>
+  <p>Office hours: Sunday to Thursday, 9 am to 5 pm.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Whitespace collapsing" data-note="The browser turns many spaces and line breaks into &lt;b&gt;one&lt;/b&gt; space. Pressing Enter in the code does &lt;b&gt;not&lt;/b&gt; create a new line on the page &amp;ndash; use &lt;code&gt;&amp;lt;br&amp;gt;&lt;/code&gt; or &lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Whitespace</title>
+</head>
+<body>
+  <p>This     sentence     has     many     spaces.</p>
+  <p>This
+     sentence
+     is written
+     on many lines.</p>
+  <p>Roses are red,<br>Violets are blue.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Preformatted text" data-note="&lt;code&gt;&amp;lt;pre&amp;gt;&lt;/code&gt; keeps &lt;b&gt;every&lt;/b&gt; space and line break exactly as typed and uses a monospace font. Good for code, ASCII art and tables of text.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pre</title>
+</head>
+<body>
+  <pre>
+Day        Time            Course
+Monday     6:00 - 7:40 pm  MSL
+Tuesday    6:00 - 7:40 pm  CD
+  </pre>
+  <pre>
+    *
+   ***
+  *****
+  </pre>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Comments" data-note="Comments are notes for programmers. The browser &lt;b&gt;ignores&lt;/b&gt; them, but anyone can see them with &lt;b&gt;View Page Source&lt;/b&gt; (Ctrl+U) &amp;ndash; never put passwords in comments.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Comments</title>
+</head>
+<body>
+  <!-- This is a single-line comment -->
+  <h1>Visible heading</h1>
+
+  <!--
+    This is a multi-line comment.
+    <p>This paragraph is commented out.</p>
+  -->
+  <p>Only this paragraph is visible.</p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

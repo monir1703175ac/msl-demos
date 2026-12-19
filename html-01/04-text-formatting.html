@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 4 &middot; Text Formatting Tags | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 4 &middot; Text Formatting Tags</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 22&ndash;25</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="b vs strong, i vs em" data-note="They &lt;b&gt;look&lt;/b&gt; the same, but &lt;code&gt;&amp;lt;strong&amp;gt;&lt;/code&gt; and &lt;code&gt;&amp;lt;em&amp;gt;&lt;/code&gt; carry &lt;b&gt;meaning&lt;/b&gt; (importance and stress). Screen readers and search engines understand them.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bold and Italic</title>
+</head>
+<body>
+  <p><b>Bold</b> text with the b tag (style only).</p>
+  <p><strong>Warning:</strong> submit before Friday (important).</p>
+  <p><i>Italic</i> text with the i tag (style only).</p>
+  <p>I <em>really</em> enjoy HTML (stress emphasis).</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="mark, small, u, del, ins, s" data-note="Highlight, smaller print, underline, deleted and inserted text. Try changing the price in &lt;code&gt;&amp;lt;ins&amp;gt;&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>More Formatting</title>
+</head>
+<body>
+  <p>Study the <mark>box model</mark> for the exam.</p>
+  <p>Admission fee: 5000 Tk <small>(non-refundable)</small></p>
+  <p>Please read the <u>attached</u> notice.</p>
+  <p>Price: <del>1200 Tk</del> <ins>950 Tk</ins></p>
+  <p><s>Seats available</s> Sold out</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="sub and sup" data-note="&lt;code&gt;&amp;lt;sub&amp;gt;&lt;/code&gt; lowers text (chemistry), &lt;code&gt;&amp;lt;sup&amp;gt;&lt;/code&gt; raises it (powers, dates, footnotes).">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subscript and Superscript</title>
+</head>
+<body>
+  <p>Water: H<sub>2</sub>O</p>
+  <p>Glucose: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></p>
+  <p>Area of a circle: &pi;r<sup>2</sup></p>
+  <p>E = mc<sup>2</sup></p>
+  <p>21<sup>st</sup> February is International Mother Language Day.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Quotes and abbreviations" data-note="&lt;code&gt;&amp;lt;blockquote&amp;gt;&lt;/code&gt; is a long, indented quote; &lt;code&gt;&amp;lt;q&amp;gt;&lt;/code&gt; adds quotation marks. Hover over &lt;b&gt;HTML&lt;/b&gt; to see the &lt;code&gt;&amp;lt;abbr&amp;gt;&lt;/code&gt; title.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quotations</title>
+</head>
+<body>
+  <p><abbr title="HyperText Markup Language">HTML</abbr> was created by Tim Berners-Lee.</p>
+  <blockquote cite="https://www.w3.org/People/Berners-Lee/">
+    The Web does not just connect machines, it connects people.
+  </blockquote>
+  <p>He said, <q>The Web is for everyone.</q></p>
+  <p><cite>Weaving the Web</cite> is his book about the Web.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Code and keyboard" data-note="Tags for computer text: &lt;code&gt;&amp;lt;code&amp;gt;&lt;/code&gt; for code, &lt;code&gt;&amp;lt;kbd&amp;gt;&lt;/code&gt; for keys, &lt;code&gt;&amp;lt;samp&amp;gt;&lt;/code&gt; for program output, &lt;code&gt;&amp;lt;var&amp;gt;&lt;/code&gt; for variables.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Computer Code</title>
+</head>
+<body>
+  <p>Use the <code>&lt;p&gt;</code> tag for paragraphs.</p>
+  <p>Press <kbd>Ctrl</kbd> + <kbd>U</kbd> to view the page source.</p>
+  <p>The program printed: <samp>Hello, World!</samp></p>
+  <p>Area = <var>length</var> &times; <var>width</var></p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 5 &middot; Build a Student Profile Page Step by Step | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 5 &middot; Build a Student Profile Page Step by Step</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 26</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="Step 1" data-note="&lt;b&gt;Step 1:&lt;/b&gt; start with the HTML5 skeleton (&lt;code&gt;!&lt;/code&gt; + &lt;b&gt;Tab&lt;/b&gt;) and add your name in &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+</head>
+<body>
+  <h1>Rafiul Islam</h1>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 2" data-note="&lt;b&gt;Step 2:&lt;/b&gt; add a one-line introduction in &lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt;; make the key words &lt;code&gt;&amp;lt;strong&amp;gt;&lt;/code&gt;; add &lt;code&gt;&amp;lt;hr&amp;gt;&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+</head>
+<body>
+  <h1>Rafiul Islam</h1>
+  <p>I am a <strong>CSE student</strong> who loves building websites.</p>
+  <hr>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 3" data-note="&lt;b&gt;Step 3:&lt;/b&gt; add an &lt;code&gt;&amp;lt;h2&amp;gt;&lt;/code&gt; section; use &lt;code&gt;&amp;lt;br&amp;gt;&lt;/code&gt; for separate lines inside one paragraph.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+</head>
+<body>
+  <h1>Rafiul Islam</h1>
+  <p>I am a <strong>CSE student</strong> who loves building websites.</p>
+  <hr>
+  <h2>Education</h2>
+  <p>B.Sc. in Computer Science and Engineering<br>
+     Dhaka International University<br>
+     <em>6th Semester</em></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 4" data-note="&lt;b&gt;Step 4:&lt;/b&gt; add Skills with &lt;code&gt;&amp;lt;mark&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;code&amp;gt;&lt;/code&gt; and &lt;code&gt;&amp;lt;sup&amp;gt;&lt;/code&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+</head>
+<body>
+  <h1>Rafiul Islam</h1>
+  <p>I am a <strong>CSE student</strong> who loves building websites.</p>
+  <hr>
+  <h2>Education</h2>
+  <p>B.Sc. in Computer Science and Engineering<br>
+     Dhaka International University<br>
+     <em>6th Semester</em></p>
+  <h2>Skills</h2>
+  <p>Currently learning <mark>HTML</mark>, CSS and JavaScript.</p>
+  <p>I can write <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> headings.</p>
+  <p>Favourite formula: E = mc<sup>2</sup></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Step 5" data-note="&lt;b&gt;Step 5:&lt;/b&gt; finish with comments, a &lt;code&gt;&amp;lt;blockquote&amp;gt;&lt;/code&gt; and a small copyright line. Now replace the details with &lt;b&gt;your own&lt;/b&gt;.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+</head>
+<body>
+  <!-- Header -->
+  <h1>Rafiul Islam</h1>
+  <p>I am a <strong>CSE student</strong> who loves building websites.</p>
+  <hr>
+
+  <!-- Education -->
+  <h2>Education</h2>
+  <p>B.Sc. in Computer Science and Engineering<br>
+     Dhaka International University<br>
+     <em>6th Semester</em></p>
+
+  <!-- Skills -->
+  <h2>Skills</h2>
+  <p>Currently learning <mark>HTML</mark>, CSS and JavaScript.</p>
+  <p>I can write <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> headings.</p>
+  <p>Favourite formula: E = mc<sup>2</sup></p>
+
+  <!-- Quote -->
+  <h2>Favourite Quote</h2>
+  <blockquote>The Web is for everyone.</blockquote>
+  <hr>
+  <p><small>&copy; 2026 Rafiul Islam. Made with <abbr title="HyperText Markup Language">HTML</abbr>.</small></p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>

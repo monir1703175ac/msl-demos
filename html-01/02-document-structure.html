@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo 2 &middot; HTML5 Document Structure and Nesting | HTML Lecture 01</title>
+  <link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html">&larr; All demos</a>
+    <h1>Demo 2 &middot; HTML5 Document Structure and Nesting</h1>
+    <span class="tag">0613-305 &middot; HTML Lecture 01 &middot; Slide 13&ndash;17</span>
+  </header>
+  <nav class="tabs"></nav>
+  <div class="note"></div>
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label">HTML code (edit me)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="smaller" title="Smaller code">A&minus;</button>
+        <button type="button" data-act="bigger" title="Bigger code">A+</button>
+        <button type="button" data-act="copy">Copy</button>
+        <button type="button" data-act="reset">Reset</button>
+      </div>
+      <div class="editor-wrap">
+        <div class="gutter"></div>
+        <textarea class="code" spellcheck="false" aria-label="HTML code editor"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="pane-head">
+        <span class="label out">Browser output (live)</span>
+        <span class="spacer"></span>
+        <button type="button" data-act="tree">Show DOM tree</button>
+        <button type="button" data-act="open">Open in new tab</button>
+      </div>
+      <div class="out-wrap">
+        <div class="browser-chrome"><i></i><i></i><i></i><span class="tabtitle"></span></div>
+        <iframe class="output" title="Rendered output"></iframe>
+        <div class="tree"></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script type="text/plain" data-example data-title="HTML5 skeleton" data-note="Every HTML5 page has this skeleton. Only what is inside &lt;code&gt;&amp;lt;body&amp;gt;&lt;/code&gt; appears on the page; &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; holds information &lt;b&gt;about&lt;/b&gt; the page. Type &lt;code&gt;!&lt;/code&gt; + &lt;b&gt;Tab&lt;/b&gt; in VS Code to get it.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSE Department</title>
+</head>
+<body>
+  <h1>Department of CSE</h1>
+  <p>Welcome to the <b>Markup and Scripting Languages</b> course.</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Nesting and the DOM tree" data-note="Click &lt;b&gt;Show DOM tree&lt;/b&gt;. Each element sits &lt;b&gt;inside&lt;/b&gt; its parent: &lt;code&gt;&amp;lt;b&amp;gt;&lt;/code&gt; is a child of &lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt;, which is a child of &lt;code&gt;&amp;lt;body&amp;gt;&lt;/code&gt;. Add another paragraph and watch the tree grow.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nesting Example</title>
+</head>
+<body>
+  <h1>Course 0613-305</h1>
+  <p>Topics: <b>HTML</b>, <i>CSS</i> and JavaScript.</p>
+  <hr>
+  <p>Credit: 3</p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Wrong nesting" data-note="Line 8 closes &lt;code&gt;&amp;lt;b&amp;gt;&lt;/code&gt; before &lt;code&gt;&amp;lt;i&amp;gt;&lt;/code&gt; (overlapping tags). The browser silently &lt;b&gt;repairs&lt;/b&gt; it &amp;ndash; open &lt;b&gt;Show DOM tree&lt;/b&gt; to see the extra &lt;code&gt;&amp;lt;i&amp;gt;&lt;/code&gt; it adds. Never rely on this: close tags in reverse order.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wrong Nesting</title>
+</head>
+<body>
+  <p><b>Bold and <i>bold-italic</b> text</i></p>
+  <p><b>Bold and <i>bold-italic</i></b> <i>text</i></p>
+</body>
+</html>
+  </script>
+  <script type="text/plain" data-example data-title="Attributes" data-note="Attributes add extra information to an element. Hover over the heading to see its &lt;code&gt;title&lt;/code&gt;. Change &lt;code&gt;lang&lt;/code&gt;, &lt;code&gt;id&lt;/code&gt; or &lt;code&gt;style&lt;/code&gt; and observe the result.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attributes</title>
+</head>
+<body>
+  <h1 id="top" title="Course code 0613-305">Markup and Scripting Languages</h1>
+  <p class="intro" style="color: teal;">Attributes go inside the opening tag.</p>
+  <p lang="bn">ওয়েব প্রোগ্রামিং শিখি</p>
+  <p hidden>This paragraph is hidden.</p>
+</body>
+</html>
+  </script>
+  <script src="assets/demo.js"></script>
+</body>
+</html>
